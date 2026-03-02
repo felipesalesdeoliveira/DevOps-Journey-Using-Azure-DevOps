@@ -1,0 +1,13 @@
+project_name    = "devopsjourney"
+environment     = "dev"
+location        = "eastus"
+subscription_id = "00000000-0000-0000-0000-000000000000"
+kubernetes_version = null
+node_count      = 2
+node_vm_size    = "Standard_DS2_v2"
+
+tags = {
+  project     = "DevOps-Journey-Using-Azure-DevOps"
+  environment = "dev"
+  owner       = "felipesalesdeoliveira"
+}
